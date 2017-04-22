@@ -1,4 +1,4 @@
-[Math/Physics/Theory (Layer 0)](#Theory)  
+[Math/Physics/Theory (Layer 0)](https://github.com/thenextbilliononline/thenextbillion.online/wiki/Theory)  
 [Hardware (Layer 1)](#Hardware)  
 [Data Link (Layer 2)](#Data)  
 [Network (Layer 3)](#Network)  
