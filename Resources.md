@@ -1,0 +1,6 @@
+* [Wireless Networking in the Developing World](wndw.net)  
+* [The Internet Society](internetsociety.org)  
+* [ISOC Internet Map](https://www.internetsociety.org/map/global-internet-report/)
+* [Khan Academy](khanacademy.org)  
+* [Open-wrt](openwrt.org)
+* [Riot Distributed Messaging Service](riot.im)
