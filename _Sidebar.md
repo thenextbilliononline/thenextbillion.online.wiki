@@ -1,5 +1,6 @@
 [Meta](Meta)
-[Math/Physics/Theory (Layer 0)](Theory)  
+[Math](Math)
+[Physics](Physics) 
 [Hardware (Layer 1)](Hardware)  
 [Data Link (Layer 2)](Data)  
 [Network (Layer 3)](Network)  
