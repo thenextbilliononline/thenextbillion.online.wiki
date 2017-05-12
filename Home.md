@@ -1,11 +1,47 @@
-Welcome to the thenextbillion.online wiki!
+Before contributing to the wiki, please read the wiki's [Meta](Meta) page. 
 
-We see the world as fundamentally improved by technology. However, technology does not in itself solve problems. All too often, improvements for the richest facets of society do not reach the poor. Despite the ubiquity of smart phones in the industrialized world, more than 1/2 of the global population does not have even basic access to the Internet. As of 2016, [The International Telephone Union](http://www.itu.int/en/ITU-D/Statistics/Documents/facts/ICTFactsFigures2016.pdf), in it's annual report on the matter, showed that only 48% of the world has access to the Internet. As you might expect, that also falls along traditional lines of class, race, and gender. While 75% of Africans are unconnected to the 'Net, only 21% of Europeans are. Women are 12% more likely to be without access than men. Only 16% of people in less developed countries use the Internet while rural folks are almost twice as likely to be without access when compared to their urban counterparts.
+[Meta](Meta)  
 
-To solve that, we have to think in ways that are anti-oppressive, intersectional, and explicitly aware of privilege. We can look to projects like One Laptop per Child which, with good intentions, was unable to solve the crises of poverty. According to [The World Bank](https://blogs.worldbank.org/impactevaluations/one-laptop-per-child-is-not-improving-reading-or-math-but-are-we-learning-enough-from-these-evaluati) recognizes that despite 10s of millions of distributed laptops, giving children out-of-context technology does not improve their math or reading scores. Certainly, standardized test scores are not the end-all, be-all of education metrics, but they are all we have. The only thing that OLPC did improve was the children's engagement with technology. This is should be obvious--giving children computers makes them more familiar with computers. What it doesn't do, however, is change anything structurally.
+This section discusses guidelines for the Wiki.
 
-So, with that in mind, you are welcome to contribute. However, your pull request will not be accepted if you do not follow these simple guidelines:
+[Physics](Physics) 
 
-1) Your knowledge of technology is a privilege. Do not take it for granted and explain every step. Even if you know what the command 'cd' does, it does not mean everyone does. It may be tedious, but each article should be able to stand on its own.
-2) Every village, town, and city is different. Do not assume you know what is best for every situation. To that end, all code, technology, and documentation should function by itself. If people need to communicate to loved ones, they do not necessarily need to write documents. If they need to learn about radio waves--they do not necessarily need to know the underlying physics. That does not mean that information should know be available and a part of this wiki. It just means that we should limit the scope of each page or project to something easily digestable. 
-3) Your documentation should be written in markdown for ease of reading and portability. If you need to docum mathematics, please use standard LaTeX notation. Your code should be portable to as many systems as practical. Do not forget to include dependencies in your documentation. Assume that your reader, your coder, your user knows nothing about the subject material, and start from there.
+This section briefly outlines the physics needed to understand computation, networks, and radio waves.
+
+[Hardware (Layer 1)](Physical)  
+
+This section roughly outlines the types of hardware and the parts needed to build a computer, a network, and a radio. This includes things like hard drives, processors, and motherboards for computers. For networks, this includes ethernet, wifi, and USB. For radios, this includes antennas, amplifiers, and demodulators.
+
+[Data Link (Layer 2)](Data)  
+
+This section discuses the data link layer which handles data frames for a Local Area Network. These frames allow for reliable transmission of data in networks (or within a computer) between two devices connected by a physical layer.
+
+[Network (Layer 3)](Network) 
+
+This section discusses the many ways to structure and manage a multi-node network including address routing and traffic control. It discusses technologies like packets, mesh networks, and the TCP/IP (Internet Protocol) Suite.
+
+[Transport (Layer 4)](Transport)  
+
+This section talks about how to reliably move the packets from layer 3 across many different devices in a network. The two main protocols for this are TCP and UDP which differ in many ways, but ultimately allow any network to connect to and communicate with the global Internet.
+
+[Session (Layer 5)](Session)  
+
+This layer controls the conversations between two computers on a network by establishing, managing, and exiting connections between two ports on the respective computers. It also provides for types of connections that determine whether data goes between the ports in both directions simultaneously, one direction at a time, or only one direction.
+
+[Presentation (Layer 6)](Presentation)  
+
+This layer takes machine-readable packets and makes them useful to applications running on the computer. In short, this terms a grid of zeroes and ones into a more human-readable form after being transported across a network.
+
+[Application (Layer 7)](Application)  
+
+This is the layer that most users are familiar with. This includes everything from and operating system (Windows, Mac OS, and Linux) to the browser (Chrome, Firefox, Safari, or Internet Explorer) and everything in between (text-editors, music players, and video games). 
+
+[Security/Privacy/Safety](Security)  
+
+This section discusses techniques for privacy, security, and safety of technology and its users. 
+
+[Outside Resources](Resources)  
+
+
+
+
