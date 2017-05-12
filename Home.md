@@ -1,13 +1,16 @@
 Before contributing to the wiki, please read the wiki's [Meta](Meta) page. 
 
-[Meta](Meta)  
+## Theory
 
-This section discusses guidelines for the Wiki.
+[Math](Math)
+This section talks about the math required to understand technology deeply and fully. While not necessarily required to operate a computer, it is good to have a reasonable understanding so that we can apply it solve problems, write code, and improve the way technology functions. 
 
 [Physics](Physics) 
 
 This section briefly outlines the physics needed to understand computation, networks, and radio waves.
 
+## OSI Model 
+The OSI model is the standard model for understanding 
 [Hardware (Layer 1)](Physical)  
 
 This section roughly outlines the types of hardware and the parts needed to build a computer, a network, and a radio. This includes things like hard drives, processors, and motherboards for computers. For networks, this includes ethernet, wifi, and USB. For radios, this includes antennas, amplifiers, and demodulators.
@@ -36,12 +39,26 @@ This layer takes machine-readable packets and makes them useful to applications 
 
 This is the layer that most users are familiar with. This includes everything from and operating system (Windows, Mac OS, and Linux) to the browser (Chrome, Firefox, Safari, or Internet Explorer) and everything in between (text-editors, music players, and video games). 
 
+## Hacker skills
+
+[Open Source Tools](Open Source)
+This section discusses open source tools that allow users to be productive, play games, and contribute code to a larger community.
+
+[Programming](Programming)
+
+This section discusses the different computer languages, what they are used for, and how to use them.
+
 [Security/Privacy/Safety](Security)  
 
 This section discusses techniques for privacy, security, and safety of technology and its users. 
 
+[Legal](Legal)
+
+This section talks about regulatory requirements for and about computers, networks, and open source tools. 
+
 [Outside Resources](Resources)  
 
+This section houses all of our favorite links to similar groups and link-minded projects. The distributed web is a distributed movement, but we will do our best to keep this section up-to-date.
 
 
 
