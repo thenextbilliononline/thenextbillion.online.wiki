@@ -3,6 +3,7 @@ Before contributing to the wiki, please read the wiki's [Meta](Meta) page.
 ## Theory
 
 [Math](Math)
+
 This section talks about the math required to understand technology deeply and fully. While not necessarily required to operate a computer, it is good to have a reasonable understanding so that we can apply it solve problems, write code, and improve the way technology functions. 
 
 [Physics](Physics) 
