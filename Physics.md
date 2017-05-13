@@ -6,6 +6,10 @@ The tiniest parts of matter
 
 The things that move to create electricity
 
+## Chemistry
+
+How we move electrons around using natural processes.
+
 ## [Circuits](Circuits)
 
 How we use the properties of electrons to do work for us.
