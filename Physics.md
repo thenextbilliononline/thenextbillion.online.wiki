@@ -1,4 +1,4 @@
-# Atoms (Atoms)
+## Atoms (Atoms)
 
 The tiniest parts of matter
 
